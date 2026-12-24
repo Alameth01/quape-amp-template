@@ -207,7 +207,8 @@
         "EnumValues": {
             "fonderie": "Fonderie",
             "citadelle": "Citadelle",
-            "catacombes": "Catacombes"
+            "catacombes": "Catacombes",
+            "noel": "Village de Noël"
         }
     },
     {
@@ -265,6 +266,21 @@
         "FieldName": "map_catacombes",
         "InputType": "checkbox",
         "ParamFieldName": "$.map_catacombes",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Village de Noël",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Cartes:map:4",
+        "Description": "Inclure cette carte dans la rotation et les votes",
+        "Keywords": "map_noel",
+        "FieldName": "map_noel",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.map_noel",
         "DefaultValue": "true",
         "EnumValues": {
             "False": "false",
