@@ -208,7 +208,8 @@
             "fonderie": "Fonderie",
             "citadelle": "Citadelle",
             "catacombes": "Catacombes",
-            "noel": "Village de Noël"
+            "noel": "Village de Noël",
+            "colisee": "Colisée"
         }
     },
     {
@@ -281,6 +282,21 @@
         "FieldName": "map_noel",
         "InputType": "checkbox",
         "ParamFieldName": "$.map_noel",
+        "DefaultValue": "true",
+        "EnumValues": {
+            "False": "false",
+            "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Colisée",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Cartes:map:4",
+        "Description": "Corps à corps uniquement : ni mitrailleuse ni arme à distance",
+        "Keywords": "map_colisee",
+        "FieldName": "map_colisee",
+        "InputType": "checkbox",
+        "ParamFieldName": "$.map_colisee",
         "DefaultValue": "true",
         "EnumValues": {
             "False": "false",
