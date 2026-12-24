@@ -119,6 +119,22 @@
         "Suffix": "minutes"
     },
     {
+        "DisplayName": "Personnages enregistrés",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Accès et sécurité:lock:2",
+        "Description": "Un personnage réserve un pseudo et garde ses statistiques (data/profiles.json)",
+        "Keywords": "accounts",
+        "FieldName": "accounts",
+        "InputType": "enum",
+        "ParamFieldName": "$.accounts",
+        "DefaultValue": "facultatif",
+        "EnumValues": {
+            "facultatif": "Au choix du joueur",
+            "obligatoire": "Obligatoires pour jouer",
+            "desactive": "Désactivés"
+        }
+    },
+    {
         "DisplayName": "Limite de frags",
         "Category": "QuAPE 3 Arena:stadia_controller",
         "Subcategory": "Match:timer:3",
@@ -356,6 +372,49 @@
         "MaxValue": "10"
     },
     {
+        "DisplayName": "Fusil à rail : dégâts",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Règles du jeu:joystick:5",
+        "Description": "Doublés à la tête. 50 = équilibré, 80 = ancienne valeur",
+        "Keywords": "raildamage",
+        "FieldName": "railDamage",
+        "InputType": "number",
+        "ParamFieldName": "$.railDamage",
+        "DefaultValue": "50",
+        "EnumValues": {},
+        "MinValue": "1",
+        "MaxValue": "500"
+    },
+    {
+        "DisplayName": "Fusil à rail : recharge",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Règles du jeu:joystick:5",
+        "Description": "Temps entre deux tirs. 1.5 = normal, 9 = recharge augmentée de 500 %",
+        "Keywords": "railreload",
+        "FieldName": "railReload",
+        "InputType": "number",
+        "ParamFieldName": "$.railReload",
+        "DefaultValue": "1.5",
+        "EnumValues": {},
+        "MinValue": "0.2",
+        "MaxValue": "30",
+        "Suffix": "secondes"
+    },
+    {
+        "DisplayName": "Vitesse de course",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Règles du jeu:joystick:5",
+        "Description": "Touche Maj. 1 = pas de course, 1.35 = 35 % plus vite",
+        "Keywords": "sprintspeed",
+        "FieldName": "sprintSpeed",
+        "InputType": "number",
+        "ParamFieldName": "$.sprintSpeed",
+        "DefaultValue": "1.35",
+        "EnumValues": {},
+        "MinValue": "1",
+        "MaxValue": "2"
+    },
+    {
         "DisplayName": "Surcharge sur la carte",
         "Category": "QuAPE 3 Arena:stadia_controller",
         "Subcategory": "Règles du jeu:joystick:5",
@@ -398,6 +457,23 @@
         "EnumValues": {
             "False": "false",
             "True": "true"
+        }
+    },
+    {
+        "DisplayName": "Minimap",
+        "Category": "QuAPE 3 Arena:stadia_controller",
+        "Subcategory": "Règles du jeu:joystick:5",
+        "Description": "Ce que les joueurs voient sur le plan",
+        "Keywords": "minimap",
+        "FieldName": "minimap",
+        "InputType": "enum",
+        "ParamFieldName": "$.minimap",
+        "DefaultValue": "tirs",
+        "EnumValues": {
+            "tirs": "Adversaires quand ils tirent",
+            "tous": "Tous les adversaires en permanence",
+            "carte": "Carte et objets seulement",
+            "non": "Pas de minimap"
         }
     },
     {
